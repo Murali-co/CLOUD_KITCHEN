@@ -223,4 +223,4 @@ npm run build
 | **Kitchen Manager** | `manager1@test.com` | `Password@123` | `/kitchen/dashboard` |
 | **Line Cook** | `staff1@test.com` | `Password@123` | `/kitchen/orders` |
 | **Delivery Courier** | `driver1@test.com` | `Password@123` | `/delivery/dashboard` |
-| **Customer** | `customer1@test.com` | `Password@123` | `/` |
+| **Customer** | `customer1@test.com` | `Password@123` | `/` |   
